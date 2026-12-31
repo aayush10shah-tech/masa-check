@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Masa Check: does your masa have folic acid?</title>
+<meta name="description" content="Scan a tortilla or masa pack, or photograph its ingredients, to see if folic acid is listed. English and Spanish. Free, nothing is uploaded.">
+<meta property="og:title" content="Masa Check">
+<meta property="og:description" content="Does your masa have folic acid? Scan the pack or photograph its ingredients.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' fill='%23ffc814'/><path d='M7 16l6 7L25 9' fill='none' stroke='%23111' stroke-width='5'/></svg>">
+<link rel="preload" href="fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main>
+  <header>
+    <h1>Masa Check</h1>
+    <div class="lang" role="group" aria-label="Language / Idioma"><button type="button" data-lang="en">English</button><button type="button" data-lang="es" lang="es">Español</button></div>
+    <p id="ask" data-t="ask"></p>
+  </header>
+
+  <section id="ways" aria-label="Check a pack">
+    <button type="button" class="big" id="scan"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5v14M6 5v14M10 5v14M12 5v14M16 5v14M18 5v14M21 5v14"/></svg><span data-t="scan"></span></button>
+    <button type="button" class="big" id="snap"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h4l2-3h6l2 3h4v13H3z"/><circle cx="12" cy="13" r="4"/></svg><span data-t="snap"></span></button>
+    <input type="file" id="photo" accept="image/*" capture="environment" hidden>
+    <form id="form" role="search">
+      <label for="q" data-t="orType"></label>
+      <input id="q" type="text" autocomplete="off" enterkeyhint="search" spellcheck="false">
+    </form>
+    <ul id="matches" hidden></ul>
+  </section>
+
+  <section id="camera" hidden>
+    <video id="video" playsinline muted></video>
+    <p id="camnote" role="status"></p>
+    <button type="button" id="stop" data-t="cancel"></button>
+  </section>
+
+  <section id="result" hidden tabindex="-1" aria-live="polite"></section>
+
+  <section id="why">
+    <h2 data-t="whyHead"></h2>
+    <p data-t="why1"></p>
+    <table>
+      <caption data-t="tableCap"></caption>
+      <tbody id="shares"></tbody>
+    </table>
+    <p class="src" data-t="tableSrc"></p>
+    <p data-t="why2"></p>
+    <h2 data-t="enoughHead"></h2>
+    <p data-t="enough"></p>
+    <h2 data-t="lawHead"></h2>
+    <p data-t="law"></p>
+  </section>
+
+  <footer>
+    <p data-t="limits"></p>
+    <p data-t="private"></p>
+    <details><summary data-t="sources"></summary><ul id="refs"></ul></details>
+    <p data-t="credit"></p>
+    <p><a href="https://github.com/aayush10shah-tech/masa-check" data-t="code"></a></p>
+  </footer>
+</main>
+<script src="vendor/zxing-reader.js" defer></script>
+<script type="module" src="app.js"></script>
+</body>
+</html>
