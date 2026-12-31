@@ -86,7 +86,7 @@ export const T = {
 
 export const REFS = [
   ['Availability of folic acid fortified corn masa products in selected areas in the United States (2026)', 'https://doi.org/10.1002/bdr2.70084'],
-  ['Fortification of corn masa flour with folic acid in the United States: an overview of the evidence (2015)', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC4480372/'],
+  ['Fortification of corn masa flour with folic acid in the United States: an overview of the evidence (2014)', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC4480372/'],
   ['Fortification of corn masa flour with folic acid in the United States (2011)', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC3134499/'],
   ['Impact of voluntary folic acid fortification of corn masa flour, NHANES 2011–2018 (2021)', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC8073626/'],
   ['Fortify Alabama: corn masa fortification for spina bifida prevention (2026)', 'https://doi.org/10.1542/peds.2025-073306'],
