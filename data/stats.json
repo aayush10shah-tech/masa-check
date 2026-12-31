@@ -1,0 +1,276 @@
+{
+ "source": "USDA FoodData Central, Branded Foods",
+ "release": "2026-10-29",
+ "kinds": {
+  "flour": {
+   "n": 32,
+   "folic": 5
+  },
+  "tortilla": {
+   "n": 273,
+   "folic": 5
+  },
+  "tostada": {
+   "n": 202,
+   "folic": 22
+  },
+  "blend": {
+   "n": 27,
+   "folic": 4
+  },
+  "wheat": {
+   "n": 675,
+   "folic": 431
+  }
+ },
+ "by_record_year": {
+  "to 2023": {
+   "flour": {
+    "n": 32,
+    "folic": 5
+   },
+   "tortilla": {
+    "n": 270,
+    "folic": 3
+   },
+   "tostada": {
+    "n": 179,
+    "folic": 2
+   },
+   "blend": {
+    "n": 27,
+    "folic": 4
+   },
+   "wheat": {
+    "n": 662,
+    "folic": 419
+   }
+  },
+  "2024 and 2025": {
+   "flour": {
+    "n": 0,
+    "folic": 0
+   },
+   "tortilla": {
+    "n": 1,
+    "folic": 0
+   },
+   "tostada": {
+    "n": 3,
+    "folic": 2
+   },
+   "blend": {
+    "n": 0,
+    "folic": 0
+   },
+   "wheat": {
+    "n": 6,
+    "folic": 6
+   }
+  },
+  "2026": {
+   "flour": {
+    "n": 0,
+    "folic": 0
+   },
+   "tortilla": {
+    "n": 2,
+    "folic": 2
+   },
+   "tostada": {
+    "n": 20,
+    "folic": 18
+   },
+   "blend": {
+    "n": 0,
+    "folic": 0
+   },
+   "wheat": {
+    "n": 7,
+    "folic": 6
+   }
+  }
+ },
+ "changed": [
+  {
+   "code": "46000811017",
+   "brand": "Old El Paso",
+   "name": "Gluten-Free Crunchy Taco Shells",
+   "kind": "tostada",
+   "now": true,
+   "now_date": "2026-07-16",
+   "before_date": "2025-06-27"
+  },
+  {
+   "code": "46000279183",
+   "brand": "Old El Paso",
+   "name": "Stand 'n Stuff Crunchy Taco Shells 10 Count",
+   "kind": "tostada",
+   "now": true,
+   "now_date": "2026-07-09",
+   "before_date": "2025-05-27"
+  },
+  {
+   "code": "46000811512",
+   "brand": "Old El Paso",
+   "name": "Gluten-Free Crunchy Taco Shells",
+   "kind": "tostada",
+   "now": true,
+   "now_date": "2026-07-07",
+   "before_date": "2025-05-28"
+  },
+  {
+   "code": "46000458182",
+   "brand": "Old El Paso",
+   "name": "Stand 'N Stuff Zesty Ranch Flavored Taco Shells 10 Count",
+   "kind": "tostada",
+   "now": true,
+   "now_date": "2026-07-02",
+   "before_date": "2026-01-05"
+  },
+  {
+   "code": "46000812014",
+   "brand": "Old El Paso",
+   "name": "Tostada Shells 12 Count",
+   "kind": "tostada",
+   "now": true,
+   "now_date": "2026-07-20",
+   "before_date": "2026-04-08"
+  },
+  {
+   "code": "46000811215",
+   "brand": "Old El Paso",
+   "name": "Crunchy White Corn Taco Shells 12 Count",
+   "kind": "tostada",
+   "now": true,
+   "now_date": "2026-08-18",
+   "before_date": "2025-07-12"
+  },
+  {
+   "code": "46000101514",
+   "brand": "Old El Paso",
+   "name": "White Corn with a Hint of Lime Stand 'n Stuff Taco Shells 10 Count",
+   "kind": "tostada",
+   "now": true,
+   "now_date": "2026-07-09",
+   "before_date": "2025-07-12"
+  },
+  {
+   "code": "46000117966",
+   "brand": "Old El Paso",
+   "name": "Stand N Stuff Taco Shells 36 Count",
+   "kind": "tostada",
+   "now": true,
+   "now_date": "2026-07-22",
+   "before_date": "2025-07-12"
+  },
+  {
+   "code": "46000137339",
+   "brand": "Old El Paso",
+   "name": "Carb Advantage Taco Shells 10 Count",
+   "kind": "tostada",
+   "now": true,
+   "now_date": "2026-07-10",
+   "before_date": "2025-11-24"
+  },
+  {
+   "code": "46000130613",
+   "brand": "Old El Paso",
+   "name": "Stand N Stuff Taco Shells 20 Count",
+   "kind": "tostada",
+   "now": true,
+   "now_date": "2026-09-22",
+   "before_date": "2026-03-23"
+  },
+  {
+   "code": "23700323781",
+   "brand": "Mexican Original",
+   "name": "6\" Yellow Corn Tortillas",
+   "kind": "tortilla",
+   "now": true,
+   "now_date": "2026-06-27",
+   "before_date": "2025-08-24"
+  },
+  {
+   "code": "23700657015",
+   "brand": "Mexican Original",
+   "name": "5.25\" Yellow Taco Shells",
+   "kind": "tostada",
+   "now": true,
+   "now_date": "2026-06-24",
+   "before_date": "2025-08-24"
+  },
+  {
+   "code": "23700657022",
+   "brand": "Mexican Original",
+   "name": "6-inch Yellow Taco Shells",
+   "kind": "tostada",
+   "now": true,
+   "now_date": "2026-06-24",
+   "before_date": "2025-08-24"
+  },
+  {
+   "code": "23700687616",
+   "brand": "Mexican Original",
+   "name": "6.25\" White Corn Tortillas",
+   "kind": "tortilla",
+   "now": true,
+   "now_date": "2026-06-24",
+   "before_date": "2026-02-14"
+  },
+  {
+   "code": "31400043748",
+   "brand": "Mexican Original",
+   "name": "5.5\" 100% Whole Grain Corn Tostada Shells, 200/1.20 oz.",
+   "kind": "tostada",
+   "now": true,
+   "now_date": "2026-06-24",
+   "before_date": "2025-08-24"
+  },
+  {
+   "code": "46000135243",
+   "brand": "Old El Paso",
+   "name": "Stand 'n Stuff Bold Jalapeno Cheddar Taco Shells 10 Count",
+   "kind": "tostada",
+   "now": true,
+   "now_date": "2026-07-09",
+   "before_date": "2026-02-25"
+  },
+  {
+   "code": "46000136561",
+   "brand": "Old El Paso",
+   "name": "Mexican Style Street Corn Flavored Taco Shells 10 Count",
+   "kind": "tostada",
+   "now": true,
+   "now_date": "2026-07-09",
+   "before_date": "2025-07-12"
+  },
+  {
+   "code": "46000143439",
+   "brand": "Old El Paso",
+   "name": "Protein Advantage Taco Shells 10 Count",
+   "kind": "tostada",
+   "now": true,
+   "now_date": "2026-07-10",
+   "before_date": "2026-05-04"
+  },
+  {
+   "code": "46000143446",
+   "brand": "Old El Paso",
+   "name": "Protein Nacho Flavor Taco Shells 8 Count",
+   "kind": "tostada",
+   "now": true,
+   "now_date": "2026-07-10",
+   "before_date": "2026-05-04"
+  },
+  {
+   "code": "46000142838",
+   "brand": "Old El Paso",
+   "name": "Stand 'N Stuff Tabasco Taco Shells 10 Count",
+   "kind": "tostada",
+   "now": true,
+   "now_date": "2026-07-09",
+   "before_date": "2026-05-04"
+  }
+ ]
+}
