@@ -1,0 +1,67 @@
+{
+ "note": "Labels drawn on a computer from USDA ingredient lists, not photos of real packs.",
+ "levels": {
+  "tilted": "up to 12 degrees, light blur",
+  "blurred": "up to 18 degrees, blur, half contrast",
+  "poor": "up to 28 degrees, strong blur, 40% contrast"
+ },
+ "table": {
+  "clear": {
+   "folic acid on label": {
+    "n": 12,
+    "yes": 12,
+    "no": 0,
+    "unsure": 0
+   },
+   "folic acid not on label": {
+    "n": 12,
+    "yes": 0,
+    "no": 10,
+    "unsure": 2
+   }
+  },
+  "tilted": {
+   "folic acid on label": {
+    "n": 12,
+    "yes": 12,
+    "no": 0,
+    "unsure": 0
+   },
+   "folic acid not on label": {
+    "n": 12,
+    "yes": 0,
+    "no": 10,
+    "unsure": 2
+   }
+  },
+  "blurred": {
+   "folic acid on label": {
+    "n": 12,
+    "yes": 5,
+    "no": 0,
+    "unsure": 7
+   },
+   "folic acid not on label": {
+    "n": 12,
+    "yes": 0,
+    "no": 7,
+    "unsure": 5
+   }
+  },
+  "poor": {
+   "folic acid on label": {
+    "n": 12,
+    "yes": 1,
+    "no": 0,
+    "unsure": 11
+   },
+   "folic acid not on label": {
+    "n": 12,
+    "yes": 0,
+    "no": 3,
+    "unsure": 9
+   }
+  }
+ },
+ "medianSeconds": 1.6
+}
