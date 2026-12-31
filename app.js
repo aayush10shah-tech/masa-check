@@ -105,6 +105,7 @@ async function startCamera() {
     const s = await navigator.mediaDevices.getUserMedia({ video: { facingMode: 'environment', width: { ideal: 1280 }, height: { ideal: 960 } } });
     if (run !== scanning) return s.getTracks().forEach((x) => x.stop());
     stream = s; $('video').srcObject = s; await $('video').play(); note.textContent = t('camAim');
+    $('camera').scrollIntoView({ block: 'nearest' });
   } catch (e) { if (run === scanning) { $('video').hidden = true; note.textContent = t('camNo'); } return; }
   const c = document.createElement('canvas'), g = c.getContext('2d', { willReadFrequently: true }), v = $('video');
   let last = '';
