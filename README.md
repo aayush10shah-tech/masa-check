@@ -2,7 +2,8 @@
 
 Find out if a pack of corn masa, tortillas or tostadas has folic acid. English and Spanish.
 
-**Try it:** https://aayush10shah-tech.github.io/masa-check/ (works best on a phone)
+**Try it:** https://aayush10shah-tech.github.io/masa-check/ (works best on a phone)  
+**Watch the demo (2:30):** https://youtu.be/c-46dV-glfg
 
 Folic acid prevents many serious defects of the brain and spine. The spine closes in the first month of pregnancy, often before anyone knows. The US has required folic acid in enriched wheat flour since 1998, but corn masa was left out. For families who eat corn tortillas every day, that is a gap, and packs that fill it look the same as packs that don't.
 

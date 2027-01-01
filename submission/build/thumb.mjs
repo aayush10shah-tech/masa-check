@@ -1,0 +1,6 @@
+// Draws the 3:2 Devpost thumbnail from a film screenshot.
+import { chromium } from 'playwright-core'; import { readFileSync } from 'node:fs';
+const img = readFileSync('../screenshots/04-photo.png').toString('base64'), font = readFileSync('../../fonts/archivo.woff2').toString('base64');
+const b = await chromium.launch({ channel: 'chrome' }), p = await b.newPage({ viewport: { width: 1200, height: 800 } });
+await p.setContent(`<style>@font-face{font-family:A;src:url(data:font/woff2;base64,${font});font-weight:100 900}body{margin:0;width:1200px;height:800px;background:#fff;font-family:A;color:#111;position:relative;overflow:hidden}h1{position:absolute;left:60px;top:150px;margin:0;font:900 142px/.95 A;letter-spacing:-.02em;border-bottom:18px solid #111;padding-bottom:34px;width:560px}p{position:absolute;left:60px;top:520px;width:560px;margin:0;font:800 54px/1.12 A}mark{background:#ffc814;padding:0 .1em}div{position:absolute;right:62px;top:26px;width:440px;height:748px;border-radius:38px;background:url(data:image/png;base64,${img}) -96.5px -31px/1433px auto}</style><h1>Masa Check</h1><p>Does your masa have <mark>folic acid?</mark></p><div></div>`);
+await p.evaluate(() => document.fonts.ready); await p.waitForTimeout(300); await p.screenshot({ path: '../thumbnail.png' }); await b.close();

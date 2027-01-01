@@ -1,0 +1,35 @@
+[
+ {"scene":"hook","pre":0.6,"lines":[
+  ["Two ingredient lists, from two packs of corn tortillas. One has folic acid. Can you find it?",3.2],
+  ["Here. In a store aisle, that's easy to miss. And it matters.",0.6]]},
+ {"scene":"title","pre":0.2,"lines":[
+  ["This is Masa Check, by Aayush Shah.",0.7]]},
+ {"scene":"problem","pre":0.2,"lines":[
+  ["Folic acid prevents many serious birth defects of the brain and spine. The spine closes in the first month of pregnancy, often before anyone knows.",0.4],
+  ["So since 1998, enriched wheat flour in the US has had to include it. Corn masa was left out.",0.4],
+  ["In a 2026 survey of 111 stores, only 2 of 178 packs of corn tortillas had it.",0.8]]},
+ {"scene":"scan","pre":0.3,"lines":[
+  ["Masa Check runs in the phone's browser. Point it at the barcode.",1.6],
+  ["It finds the product in a copy of the USDA database. Folic acid is listed, and the record is from July 2026.",0.7]]},
+ {"scene":"old","pre":0.2,"lines":[
+  ["You can also type a brand.",1.6],
+  ["This one isn't listed. But look at the date. That record is old, and recipes change. So the page asks for the pack itself.",0.8]]},
+ {"scene":"photo","pre":0.2,"lines":[
+  ["Take a photo of the ingredients. The phone reads the text, and marks the words it found. The photo never leaves the phone.",0.8]]},
+ {"scene":"blur","pre":0.2,"lines":[
+  ["If the photo is blurry, it doesn't guess. It says it can't tell.",0.6],
+  ["I tested the reader on 96 drawn labels, clear and blurred. 60 answers were right, 36 were can't tell, and none were wrong. Real packs come next.",0.8]]},
+ {"scene":"spanish","pre":0.2,"lines":[
+  ["Everything is in Spanish too. If the answer is no, it shows packs that do list folic acid, and writes a short note to the maker.",0.9]]},
+ {"scene":"finding","pre":0.2,"lines":[
+  ["Building it, I found that labels are changing right now. I compared older and newer records for the same barcodes.",0.4],
+  ["20 corn products went from no folic acid to folic acid. None went the other way. All 20 came from just two brands.",0.4],
+  ["But most corn records are from 2023 or earlier. So a normal barcode app can give an old answer. This one shows the date, and reads the pack.",0.8]]},
+ {"scene":"plan","pre":0.2,"lines":[
+  ["It's a plain web page with no server, so it costs almost nothing to run.",0.3],
+  ["The next step is testing real packs, and asking a community health worker to check the Spanish. Then clinics could share the link.",0.8]]},
+ {"scene":"limits","pre":0.2,"lines":[
+  ["It isn't medical advice, and fortified masa doesn't replace a supplement.",0.4],
+  ["This was made with Claude Code, and this voice is synthetic.",0.4],
+  ["Check your own masa at the link below.",1.4]]}
+]
